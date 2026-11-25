@@ -16,14 +16,14 @@ const rawArtistsData = [
     instagram: "https://www.instagram.com/kanangill/"
   },
   {
-    id: "shilpa-rao",
+    id: "Shilpa Rao Ghazal Tour Deck.pdf",
     name: "Shilpa Rao",
     image: "shilpa-rao.jpg",
     description: "Renowned playback singer known for her soulful voice and chart-topping hits.",
     shows: [
-      "March 2027 (Tentative) - Delhi",
-      "March 2027 (Tentative) - Pune",
-      "March 2027 (Tentative) - Jaipur",
+      "Feb 2027 (Tentative) - Delhi",
+      "Feb 2027 (Tentative) - Pune",
+      "Feb 2027 (Tentative) - Jaipur",
       "March 2027 (Tentative) - Kolkata",
       "March 2027 (Tentative) - Hyderabad",
       "March 2027 (Tentative) - Bangalore",
@@ -58,45 +58,33 @@ const rawArtistsData = [
     ]
   },
   {
-    id: "Osho Jain  (1)_compressed.pdf",
+    id: "Osho Jain Sponsorship Deck.pdf",
     name: "Osho Jain",
     image: "osho-jain.jpg",
-    description: "Indie singer-songwriter weaving magic with his acoustic tunes.",
+    description: "Indore-born, Mumbai-based singer-songwriter with over 2M monthly Spotify listeners & 138M career streams.",
     shows: [
-      "Nov 28, 2026 - Bengaluru",
-      "Nov 29, 2026 - Hyderabad",
-      "Dec 4, 2026 - Mumbai",
-      "Dec 5, 2026 - Pune",
-      "Dec 6, 2026 - Goa",
-      "Dec 12, 2026 - Manali",
-      "Dec 13, 2026 - Chandigarh",
-      "Dec 18, 2026 - Delhi",
-      "Dec 19, 2026 - Meerut",
-      "Dec 20, 2026 - Dehradun",
-      "Dec 25, 2026 - Lucknow",
-      "Dec 26, 2026 - Kanpur",
-      "Dec 27, 2026 - Varanasi",
-      "Jan 8, 2027 - Kochi",
-      "Jan 9, 2027 - Coimbatore",
-      "Jan 10, 2027 - Thane",
-      "Jan 15, 2027 - Siliguri",
-      "Jan 16, 2027 - Guwahati",
-      "Jan 17, 2027 - Kolkata",
-      "Jan 23, 2027 - Indore",
-      "Jan 24, 2027 - Bhopal",
-      "Jan 30, 2027 - Raipur",
-      "Jan 31, 2027 - Nagpur",
-      "Feb 5, 2027 - Hyderabad",
-      "Feb 6, 2027 - Bangalore",
-      "Feb 7, 2027 - Bhubaneshwar",
-      "Feb 12, 2027 - Vadodara",
-      "Feb 13, 2027 - Rajkot",
-      "Feb 14, 2027 - Ahmedabad",
-      "Feb 19, 2027 - Gurugram",
-      "Feb 20, 2027 - Delhi",
-      "Feb 21, 2027 - Jaipur",
-      "Mar 13, 2027 - Pune",
-      "Mar 14, 2027 - Mumbai"
+      "Nov 28, 2026 - Lake Shore Mall, Hyderabad",
+      "Nov 28, 2026 - St. Joseph's Auditorium, Bengaluru",
+      "Dec 4, 2026 - The Fine Arts, Mumbai",
+      "Dec 5, 2026 - Pune (TBA)",
+      "Dec 13, 2026 - Indradhanush Auditorium, Panchkula",
+      "Dec 19, 2026 - Romeo Lane, Ranchi",
+      "Dec 25, 2026 - Lod Siliguri, Siliguri",
+      "Dec 26, 2026 - Guwahati (TBA)",
+      "Dec 27, 2026 - Dhono Dhanyo Auditorium, Kolkata",
+      "Jan 17, 2027 - The Fine Arts, Mumbai",
+      "Jan 31, 2027 - Deep Smriti Auditorium, Jaipur",
+      "Feb 5, 2027 - Manas Bhawan, Jabalpur",
+      "Feb 6, 2027 - Vasantrao Deshpande Hall, Nagpur",
+      "Feb 7, 2027 - Pandit Dindayal Auditorium, Raipur",
+      "Feb 12, 2027 - Atal Bihari Vajpayee Auditorium, Surat",
+      "Feb 13, 2027 - Pandit Dindayal Auditorium, Vadodara",
+      "Feb 14, 2027 - Auda Auditorium, Ahmedabad",
+      "Feb 21, 2027 - Rail Auditorium, Bhubaneshwar",
+      "Mar 13, 2027 - Jupiter Auditorium, Lucknow",
+      "Mar 14, 2027 - DLW Auditorium, Varanasi",
+      "Mar 27, 2027 - Lata Mangeshkar Auditorium, Indore",
+      "Mar 28, 2027 - Ravindra Bhavan Auditorium, Bhopal"
     ],
     instagram: "https://www.instagram.com/oshojain_/"
   },
@@ -187,20 +175,19 @@ const rawArtistsData = [
     }
   },
   {
-    id: "Khan Saab (3)_compressed.pdf",
+    id: "Khan Saab Sponsorship Deck.pdf",
     name: "Khan Saab",
     image: "khan-saab.png",
-    description: "Soulful Punjabi and Sufi singer.",
+    description: "Soulful Punjabi and Sufi singer known for his emotionally charged sound and generational hits.",
     shows: [
-      "Jan 9, 2027 - Delhi-NCR",
-      "Jan 10, 2027 - Chandigarh / Ludhiana",
-      "Jan 16, 2027 - Mumbai",
-      "Jan 17, 2027 - Pune",
-      "Jan 31, 2027 - Lucknow",
-      "Feb 6, 2027 - Bengaluru",
-      "Feb 7, 2027 - Hyderabad",
-      "Feb 13, 2027 - Ahmedabad",
-      "Feb 14, 2027 - Mumbai Central"
+      "Jan 31, 2027 - Gurugram (Venue TBA)",
+      "Feb 6, 2027 - Shanmukhanda, Mumbai",
+      "Feb 7, 2027 - Kopa Mall, Pune",
+      "Feb 14, 2027 - CP67, Chandigarh",
+      "Feb 20, 2027 - Regalia, Lucknow",
+      "Feb 21, 2027 - Mall of Dehradun, Dehradun",
+      "Mar 6, 2027 - Phoenix Mall, Bangalore",
+      "Mar 7, 2027 - KD Jadhav, Delhi"
     ],
     instagram: "https://www.instagram.com/realkhansaab/"
   },
@@ -322,7 +309,7 @@ const rawArtistsData = [
     id: "Ruchika Lohiya - Chikka Deck (1)_compressed.pdf",
     name: "Ruchika Lohiya (Chikka)",
     image: "ruchika-lohiya.jpg",
-    description: "Hilarious and witty comic taking the internet by storm.",
+    description: "A Poet, Storyteller and spoken word artist known for blending storytelling with poetry.",
     shows: [
       "Oct 24, 2026 - Kanpur",
       "Oct 25, 2026 - Lucknow",
@@ -347,15 +334,17 @@ const rawArtistsData = [
     instagram: "https://www.instagram.com/__chikka/"
   },
   {
-    id: "_Akanksha Grover Sponsership Deck_talkatora.pdf_compressed.pdf",
+    id: "Akanksha Grover Sponsorship Deck.pdf",
     name: "Akanksha Grover",
     image: "akanksha-grover.jpg",
-    description: "Engaging and dynamic performer.",
+    description: "Akanksha Grover is a classical and semi-classical vocalist known for performing ghazals, poetry, and intimate baithak (mehfil-style) musical gatherings",
     shows: [
-      "Nov 20, 2026 - Kolkata",
-      "Jan 20, 2027 - Delhi",
-      "Feb 27, 2027 - Mumbai"
-
+      "Nov 20, 2026 - Kala Mandir, Kolkata",
+      "Feb 27, 2027 - Shanmukhanda Auditorium, Mumbai",
+      "Feb 2027 (Tentative) - Shilpkala Vedika, Hyderabad",
+      "Feb 2027 (Tentative) - Prestige, Bangalore",
+      "Feb 2027 (Tentative) - Buntara Bhawan, Pune",
+      "Feb 2027 (Tentative) - PDPU, Ahmedabad"
     ],
     instagram: "https://www.instagram.com/akankssha.groverr/"
   },
@@ -370,11 +359,23 @@ const rawArtistsData = [
     instagram: "https://www.instagram.com/karmathelekhak/?hl=en"
   },
   {
-    id: "Oriole Bharat Chauhan deck  (2)_compressed.pdf",
+    id: "Bharat Chauhan Sponsorship Deck.pdf",
     name: "Bharat Chauhan",
     image: "bharat-chauhan.jpg",
-    description: "Soulful voice exploring depths of human emotions through music.",
-    shows: ["To Be Announced"],
+    description: "Acclaimed indie singer-songwriter known for introspective songwriting and evocative vocals.",
+    shows: [
+      "Talkatora Stadium, Delhi",
+      "Phoenix Mall, Mumbai",
+      "High Spirits, Pune",
+      "Studio XO, Hyderabad",
+      "The Humming Tree, Bangalore",
+      "Studio XO, Dehradun",
+      "Odin, Guwahati",
+      "Studio XO, Chandigarh",
+      "Bellaciao, Lucknow",
+      "Boss, Jaipur",
+      "Refinery, Kolkata"
+    ],
     instagram: "https://www.instagram.com/bharatchauhanmusic/?hl=en"
   },
   {
@@ -402,12 +403,13 @@ const rawArtistsData = [
     instagram: "https://www.instagram.com/splash.n.play/"
   },
   {
-    id: "NO WAY Comedy Festival_compressed.pdf",
+    id: "NO WAY Comedy Festival Gurgaon Deck.pdf",
     name: "NO WAY! Comedy Festival",
     image: "no-way-comedy-festival.jpg",
-    description: "India's biggest multi-genre comedy festival - 3 days of stand-up headliners, poetry, open mics & after-parties. City Takeover: Bangalore at Jayamahal Palace.",
+    description: "India's biggest multi-genre comedy festival featuring top headliners, shining stars & after-parties. City Takeover: Felix Mall, Gurgaon.",
     shows: [
-      "To Be Announced"
+      "Feb 13, 2027 - Felix Mall, Gurgaon",
+      "Feb 14, 2027 - Felix Mall, Gurgaon"
     ],
     instagram: "https://www.instagram.com/nowaycomedyfestival/",
     sponsorship: {
