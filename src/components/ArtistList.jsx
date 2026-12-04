@@ -452,6 +452,36 @@ const ArtistList = () => {
         }
       },
       {
+        id: "",
+        name: "Jasleen Royal",
+        image: "jasleen-royal.jpg",
+        description: "Jasleen Kaur Royal is an Indian singer, songwriter and composer who sings in Punjabi, Hindi, Bengali and Gujarati. In 2022, she won the Filmfare Award for Best Music Director for the film Shershaah (2021).",
+        shows: [
+          "To Be Announced"
+        ],
+        instagram: "https://www.instagram.com/jasleenroyal/"
+      },
+      {
+        id: "",
+        name: "Prateek Kuhad",
+        image: "prateek-kuhad.jpg",
+        description: "Prateek Kuhad is an Indian singer-songwriter and musician who makes independent music in Hindi and English. He is best known for his tracks \"Kasoor\" and \"Co2\".",
+        shows: [
+          "To Be Announced"
+        ],
+        instagram: "https://www.instagram.com/prateekkuhad/"
+      },
+      {
+        id: "",
+        name: "Pranit More",
+        image: "pranit-more.jpg",
+        description: "Pranit More is an Indian stand-up comedian, television personality and former radio jockey. He is noted for his observational humor rooted in Indian daily life and culture, and rose to mainstream fame as a contestant in Bigg Boss 19.",
+        shows: [
+          "To Be Announced"
+        ],
+        instagram: "https://www.instagram.com/rj_pranit/"
+      },
+      {
         id: "NO WAY Comedy Festival Gurgaon Deck.pdf",
         name: "NO WAY! Comedy Festival",
         image: "no-way-comedy-festival.jpg",
