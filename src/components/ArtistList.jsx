@@ -69,9 +69,7 @@ const ArtistList = () => {
         image: "osho-jain.jpg",
         description: "Indore-born, Mumbai-based singer-songwriter with over 2M monthly Spotify listeners & 138M career streams.",
         shows: [
-          "Nov 28, 2026 - Lake Shore Mall, Hyderabad",
-          "Nov 28, 2026 - St. Joseph's Auditorium, Bengaluru",
-          "Dec 4, 2026 - The Fine Arts, Mumbai",
+         
           "Dec 5, 2026 - Pune (TBA)",
           "Dec 13, 2026 - Indradhanush Auditorium, Panchkula",
           "Dec 19, 2026 - Romeo Lane, Ranchi",
@@ -101,12 +99,7 @@ const ArtistList = () => {
         image: "harsh-gujral.jpg",
         description: "High-energy standup comedian with great crowd work.",
         shows: [
-          
-          "Nov 21, 2026 - Bilaspur",
-          "Nov 22, 2026 - Alwar",
-          "Nov 27, 2026 - Jawaharlal Nehru Memorial Hall: Pune",
-          "Nov 28, 2026 - Sophia Bhabha Auditorium: Mumbai",
-          "Nov 29, 2026 - Dhano Dhanyo Auditorium: Kolkata",
+       
           "Dec 5, 2026 - Tagore Theatre, Chandigarh",
           "Dec 10, 2026 - Ahmedabad",
           "Dec 11, 2026 - Surat",
@@ -147,7 +140,7 @@ const ArtistList = () => {
         description: "Rising star with a unique blend of storytelling.",
         shows: [
          
-          "Nov 29, 2026 - DOME SVP Stadium, Mumbai",
+         
           "Dec 6, 2026 - Bengaluru",
           "Dec 18, 2026 - Ahmedabad",
           "Dec 19, 2026 - Vadodara",
@@ -167,7 +160,7 @@ const ArtistList = () => {
         description: "Master of relatable anecdotes and storytelling.",
         shows: [
           
-      "Nov 28, 2026 - DOME, Mumbai",
+     
       "Dec 5, 2026 - Nazrul Mancha: Southern Avenue, Kolkata",
       "Dec 12, 2026 - Jawaharlal Nehra Memorial Hall, Pune",
       "Dec 19, 2026 - KD Jadhav Indoor Hall, New Delhi",
@@ -212,9 +205,7 @@ const ArtistList = () => {
         description: "Renowned classical and Sufi artist.",
         shows: [
          
-          "Oct 31, 2026 - Hyderabad",
-          "Nov 14, 2026 - Ahmedabad",
-          "Nov 28, 2026 - Delhi",
+          
           "Dec 25, 2026 - Bangalore",
           "Jan 9, 2027 - Chandigarh",
           "Jan 16, 2027 - Pune",
@@ -251,13 +242,7 @@ const ArtistList = () => {
         image: "ravi-gupta.jpg",
         description: "Observational comedy that hits right at home.",
         shows: [
-          "Nov 21, 2026 - YB Chavan Auditorium, Mumbai",
-          "Nov 22, 2026 - Bangalore",
-          "Nov 26, 2026 - Amritsar",
-          "Nov 27, 2026 - Vishnudas Bhave Natyagruha, Navi Mumbai",
-          "Nov 28, 2026 - Jawaharlal Nehru Memorial Hall, Pune",
-          "Nov 29, 2026 - Dhano Dhanyo Auditorium, Kolkata",
-          "Dec 4, 2026 - Mumbai",
+        
           "Dec 5, 2026 - Balwant Gargi Auditorium: Bathinda",
           "Dec 6, 2026 - Guru Nanak Dev Bhawan: Ludhiana",
           "Dec 10, 2026 - Agra",
@@ -328,13 +313,7 @@ const ArtistList = () => {
         description: "A Poet, Storyteller and spoken word artist known for blending storytelling with poetry.",
         shows: [
         
-          "Oct 31, 2026 - Indore",
-          "Nov 1, 2026 - Bhopal",
-          "Nov 21, 2026 - Chandigarh",
-          "Nov 22, 2026 - Ludhiana",
-          "Nov 27, 2026 - Vadodara",
-          "Nov 28, 2026 - Ahmedabad",
-          "Nov 29, 2026 - Surat",
+         
           "Dec 5, 2026 - Hyderabad",
           "Dec 6, 2026 - Bangalore",
           "Dec 19, 2026 - Mumbai",
@@ -355,7 +334,7 @@ const ArtistList = () => {
         image: "akanksha-grover.jpg",
         description: "Akanksha Grover is a classical and semi-classical vocalist known for performing ghazals, poetry, and intimate baithak (mehfil-style) musical gatherings",
         shows: [
-          "Nov 20, 2026 - Kala Mandir, Kolkata",
+        
           "Feb 27, 2027 - Shanmukhanda Auditorium, Mumbai",
           "Feb 2027 (Tentative) - Shilpkala Vedika, Hyderabad",
           "Feb 2027 (Tentative) - Prestige, Bangalore",
