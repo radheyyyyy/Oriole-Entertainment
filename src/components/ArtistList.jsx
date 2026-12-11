@@ -70,7 +70,7 @@ const ArtistList = () => {
         description: "Indore-born, Mumbai-based singer-songwriter with over 2M monthly Spotify listeners & 138M career streams.",
         shows: [
          
-          "Dec 5, 2026 - Pune (TBA)",
+          
           "Dec 13, 2026 - Indradhanush Auditorium, Panchkula",
           "Dec 19, 2026 - Romeo Lane, Ranchi",
           "Dec 25, 2026 - Lod Siliguri, Siliguri",
@@ -100,8 +100,7 @@ const ArtistList = () => {
         description: "High-energy standup comedian with great crowd work.",
         shows: [
        
-          "Dec 5, 2026 - Tagore Theatre, Chandigarh",
-          "Dec 10, 2026 - Ahmedabad",
+          
           "Dec 11, 2026 - Surat",
           "Dec 12, 2026 - Vadodara",
           "Dec 18, 2026 - Maharaja Ganga Singh Auditorium: Bikaner",
@@ -141,7 +140,7 @@ const ArtistList = () => {
         shows: [
          
          
-          "Dec 6, 2026 - Bengaluru",
+          
           "Dec 18, 2026 - Ahmedabad",
           "Dec 19, 2026 - Vadodara",
           "Dec 20, 2026 - Rajkot",
@@ -161,7 +160,7 @@ const ArtistList = () => {
         shows: [
           
      
-      "Dec 5, 2026 - Nazrul Mancha: Southern Avenue, Kolkata",
+      
       "Dec 12, 2026 - Jawaharlal Nehra Memorial Hall, Pune",
       "Dec 19, 2026 - KD Jadhav Indoor Hall, New Delhi",
       "Dec 20, 2026 - KD Jadhav Indoor Hall, New Delhi",
@@ -243,9 +242,7 @@ const ArtistList = () => {
         description: "Observational comedy that hits right at home.",
         shows: [
         
-          "Dec 5, 2026 - Balwant Gargi Auditorium: Bathinda",
-          "Dec 6, 2026 - Guru Nanak Dev Bhawan: Ludhiana",
-          "Dec 10, 2026 - Agra",
+         
           "Dec 11, 2026 - Gwalior",
           "Dec 12, 2026 - Indore",
           "Dec 13, 2026 - Bhopal",
@@ -314,8 +311,7 @@ const ArtistList = () => {
         shows: [
         
          
-          "Dec 5, 2026 - Hyderabad",
-          "Dec 6, 2026 - Bangalore",
+         
           "Dec 19, 2026 - Mumbai",
           "Dec 20, 2026 - Pune",
           "Dec 27, 2026 - Jaipur",
