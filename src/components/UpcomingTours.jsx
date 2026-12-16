@@ -64,8 +64,6 @@ const rawArtistsData = [
     description: "Indore-born, Mumbai-based singer-songwriter with over 2M monthly Spotify listeners & 138M career streams.",
     shows: [
       
-     
-      "Dec 13, 2026 - Indradhanush Auditorium, Panchkula",
       "Dec 19, 2026 - Romeo Lane, Ranchi",
       "Dec 25, 2026 - Lod Siliguri, Siliguri",
       "Dec 26, 2026 - Guwahati (TBA)",
@@ -93,9 +91,6 @@ const rawArtistsData = [
     description: "High-energy standup comedian with great crowd work.",
     shows: [
         
-          
-          "Dec 11, 2026 - Surat",
-          "Dec 12, 2026 - Vadodara",
           "Dec 18, 2026 - Maharaja Ganga Singh Auditorium: Bikaner",
           "Dec 19, 2026 - Jaipur",
           "Dec 25, 2026 - Pune",
@@ -148,11 +143,6 @@ const rawArtistsData = [
     description: "Master of relatable anecdotes and storytelling.",
     shows: [
      
-      
-     
-     
-      "Dec 12, 2026 - Jawaharlal Nehra Memorial Hall, Pune",
-      "Dec 19, 2026 - KD Jadhav Indoor Hall, New Delhi",
       "Dec 20, 2026 - KD Jadhav Indoor Hall, New Delhi",
       "Dec 26, 2026 - Koramangala Indoor Stadium, Bangalore",
       "Dec 27, 2026 - Koramangala Indoor Stadium, Bangalore",
@@ -225,10 +215,6 @@ const rawArtistsData = [
     description: "Observational comedy that hits right at home.",
     shows: [
          
-          
-          "Dec 11, 2026 - Gwalior",
-          "Dec 12, 2026 - Indore",
-          "Dec 13, 2026 - Bhopal",
           "Dec 17, 2026 - Bareilly",
           "Dec 18, 2026 - Rampur",
           "Dec 19, 2026 - Indradhanush Auditorium, Panchkula: Chandigarh",
