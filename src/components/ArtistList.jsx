@@ -73,8 +73,7 @@ const ArtistList = () => {
         shows: [
        
           
-          "Dec 18, 2026 - Maharaja Ganga Singh Auditorium: Bikaner",
-          "Dec 19, 2026 - Jaipur",
+         
           "Dec 25, 2026 - Pune",
           "Dec 26, 2026 - Bengaluru",
           "Dec 27, 2026 - Kedarnath Sahni Auditorium: Delhi",
@@ -129,7 +128,7 @@ const ArtistList = () => {
         description: "Master of relatable anecdotes and storytelling.",
         shows: [
           
-      "Dec 20, 2026 - KD Jadhav Indoor Hall, New Delhi",
+      
       "Dec 26, 2026 - Koramangala Indoor Stadium, Bangalore",
       "Dec 27, 2026 - Koramangala Indoor Stadium, Bangalore",
         
@@ -210,10 +209,7 @@ const ArtistList = () => {
         
          
           
-          "Dec 17, 2026 - Bareilly",
-          "Dec 18, 2026 - Rampur",
-          "Dec 19, 2026 - Indradhanush Auditorium, Panchkula: Chandigarh",
-          "Dec 20, 2026 - Dehradun",
+          
           "Dec 25, 2026 - The Fine Arts Society, Mumbai",
           "Dec 26, 2026 - Sophia Bhabha Auditorium, Mumbai",
           "Dec 27, 2026 - Sir Mutha Venkatasubba Rao Concert Hall: Chennai",
@@ -276,8 +272,7 @@ const ArtistList = () => {
         
          
          
-          "Dec 19, 2026 - Mumbai",
-          "Dec 20, 2026 - Pune",
+         
           "Dec 27, 2026 - Jaipur",
           "Jan 8, 2027 - Dehradun",
           "Jan 9, 2027 - Delhi",
@@ -355,9 +350,7 @@ const ArtistList = () => {
         image: "vikas-kush-sharma.png",
         description: "Standup comedian known for his hilarious and engaging performances.",
         shows: [
-          "Dec 18, 2026 - To Be Announced",
-          "Dec 19, 2026 - YB Chavan, Mumbai",
-          "Dec 20, 2026 - Indore",
+          
           "Dec 25, 2026 - Guftagu, Gurugram",
           "Dec 26, 2026 - To Be Announced",
           "Dec 27, 2026 - IRDT, Dehradun",
