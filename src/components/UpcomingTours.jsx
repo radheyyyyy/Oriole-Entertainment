@@ -425,7 +425,7 @@ const rawArtistsData = [
     }
   },
   {
-    id: "",
+    id: "Jasleen Royal Sponsorship Deck.pdf",
     name: "Jasleen Royal",
     image: "jasleen-royal.jpg",
     description: "Jasleen Kaur Royal is an Indian singer, songwriter and composer who sings in Punjabi, Hindi, Bengali and Gujarati. In 2022, she won the Filmfare Award for Best Music Director for the film Shershaah (2021).",
