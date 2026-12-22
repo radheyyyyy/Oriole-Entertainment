@@ -88,7 +88,7 @@ const ArtistList = () => {
         image: "amit-tandon.png",
         description: "The married guy comedy, highly relatable for family audiences.",
         shows: [
-          "19 Dec 2026 - Talkatora Stadium, Delhi",
+          "To be Announced",
         ],
         instagram: "https://www.instagram.com/amitandon17/",
         sponsorship: {
