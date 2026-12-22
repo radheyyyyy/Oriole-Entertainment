@@ -63,35 +63,7 @@ const ArtistList = () => {
         ]
       },
 
-      {
-        id: "Osho Jain Sponsorship Deck.pdf",
-        name: "Osho Jain",
-        image: "osho-jain.jpg",
-        description: "Indore-born, Mumbai-based singer-songwriter with over 2M monthly Spotify listeners & 138M career streams.",
-        shows: [
-         
-          
-        
-          "Dec 19, 2026 - Romeo Lane, Ranchi",
-          "Dec 25, 2026 - Lod Siliguri, Siliguri",
-          "Dec 26, 2026 - Guwahati (TBA)",
-          "Dec 27, 2026 - Dhono Dhanyo Auditorium, Kolkata",
-          "Jan 17, 2027 - The Fine Arts, Mumbai",
-          "Jan 31, 2027 - Deep Smriti Auditorium, Jaipur",
-          "Feb 5, 2027 - Manas Bhawan, Jabalpur",
-          "Feb 6, 2027 - Vasantrao Deshpande Hall, Nagpur",
-          "Feb 7, 2027 - Pandit Dindayal Auditorium, Raipur",
-          "Feb 12, 2027 - Atal Bihari Vajpayee Auditorium, Surat",
-          "Feb 13, 2027 - Pandit Dindayal Auditorium, Vadodara",
-          "Feb 14, 2027 - Auda Auditorium, Ahmedabad",
-          "Feb 21, 2027 - Rail Auditorium, Bhubaneshwar",
-          "Mar 13, 2027 - Jupiter Auditorium, Lucknow",
-          "Mar 14, 2027 - DLW Auditorium, Varanasi",
-          "Mar 27, 2027 - Lata Mangeshkar Auditorium, Indore",
-          "Mar 28, 2027 - Ravindra Bhavan Auditorium, Bhopal"
-        ],
-        instagram: "https://www.instagram.com/oshojain_/"
-      },
+     
 
       {
         id: "Harsh Gujral sponsorship deck_compressed.pdf",
