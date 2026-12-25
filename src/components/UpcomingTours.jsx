@@ -41,11 +41,12 @@ const rawArtistsData = [
     image: "hifaf.jpg",
     description: "Himalayan Indie Film and Arts Festival.",
     status: "executed",
-    shows: [
-      "Dec 11, 2026 - Devlok, Baragrahan, Manali",
-      "Dec 12, 2026 - Devlok, Baragrahan, Manali",
-      "Dec 13, 2026 - Devlok, Baragrahan, Manali"
-    ],
+    statusLabel: "HIFAF'26 SUCCESSFULLY EXECUTED",
+    upcomingNotice: {
+      label: "2027",
+      value: "To Be Announced"
+    },
+    shows: [],
     instagram: "https://www.instagram.com/hifaf_/?hl=en",
     driveLink: {
       name: "Carvaan- After Movies/Shots",
@@ -81,24 +82,6 @@ const rawArtistsData = [
           "Feb 20, 2027 - Chandigarh",
     ],
     instagram: "https://www.instagram.com/realharshgujral/"
-  },
-  {
-    id: "Amit Tandon (2)_compressed.pdf",
-    name: "Amit Tandon",
-    image: "amit-tandon.png",
-    description: "The married guy comedy, highly relatable for family audiences.",
-    shows: [
-      "To Be Announced"
-    ],
-    instagram: "https://www.instagram.com/amitandon17/",
-    sponsorship: {
-      titleSponsor: {
-        status: 'sponsored',
-        sponsorName: 'NAWGATI',
-        logo: '/images/brands/nawgati_dark.svg'
-      },
-      coPoweredBy: { status: 'available', label: 'AVAILABLE' }
-    }
   },
   {
     id: "Avinash Gupta_compressed.pdf",
@@ -682,8 +665,8 @@ export default function UpcomingTours() {
                 {artist.status === 'executed' && (
                   <div className="tour-card__executed">
                     <span className="sponsor-badge badge-executed">
-                      <CheckCircle2 size={14} strokeWidth={2.4} />
-                      SUCCESSFULLY EXECUTED
+                      <CheckCircle2 size={14} strokeWidth={2.4} style={{ flexShrink: 0 }} />
+                      {artist.statusLabel || 'SUCCESSFULLY EXECUTED'}
                     </span>
                   </div>
                 )}
@@ -732,8 +715,20 @@ export default function UpcomingTours() {
 
                 {/* Upcoming Shows */}
                 <div className="tour-card__shows">
-                  <h4><Calendar size={16} /> {artist.status === 'executed' ? 'Event Dates' : 'Upcoming Shows'}</h4>
+                  <h4><Calendar size={16} /> {artist.upcomingNotice ? 'Upcoming Shows' : (artist.status === 'executed' ? 'Event Dates' : 'Upcoming Shows')}</h4>
                   <div className="shows-list">
+                    {artist.upcomingNotice && (
+                      <div className="shows-month tba-month upcoming-notice">
+                        <p className="shows-month-label">{artist.upcomingNotice.label}</p>
+                        <table className="shows-table">
+                          <tbody>
+                            <tr>
+                              <td colSpan="2">{artist.upcomingNotice.value}</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    )}
                     {Object.entries(grouped).map(([monthYear, showsList]) => (
                       <div key={monthYear} className="shows-month">
                         <p className="shows-month-label">{monthYear}</p>

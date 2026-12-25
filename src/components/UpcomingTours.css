@@ -130,9 +130,15 @@
   color: #15803d;
   border: 1px solid rgba(22, 163, 74, 0.3);
   padding: 0.32rem 0.9rem;
-  font-size: 0.74rem;
+  font-size: 0.72rem;
   font-weight: 800;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.06em;
+  text-align: center;
+}
+
+.upcoming-notice:not(:last-child) {
+  padding-bottom: 0.5rem;
+  border-bottom: 1px dashed var(--border);
 }
 
 /* Sponsorship Block */

@@ -46,11 +46,12 @@ const ArtistList = () => {
         image: "hifaf.jpg",
         description: "Himalayan Indie Film and Arts Festival.",
         status: "executed",
-        shows: [
-          "Dec 11, 2026 - Devlok, Baragrahan, Manali",
-          "Dec 12, 2026 - Devlok, Baragrahan, Manali",
-          "Dec 13, 2026 - Devlok, Baragrahan, Manali"
-        ],
+        statusLabel: "HIFAF'26 SUCCESSFULLY EXECUTED",
+        upcomingNotice: {
+          label: "2027",
+          value: "To Be Announced"
+        },
+        shows: [],
         instagram: "https://www.instagram.com/hifaf_/?hl=en",
         driveLink: {
           name: "Carvaan- After Movies/Shots",
@@ -88,25 +89,6 @@ const ArtistList = () => {
           "Feb 20, 2027 - Chandigarh",
         ],
         instagram: "https://www.instagram.com/realharshgujral/"
-      },
-
-      {
-        id: "Amit Tandon (2)_compressed.pdf",
-        name: "Amit Tandon",
-        image: "amit-tandon.png",
-        description: "The married guy comedy, highly relatable for family audiences.",
-        shows: [
-          "To be Announced",
-        ],
-        instagram: "https://www.instagram.com/amitandon17/",
-        sponsorship: {
-          titleSponsor: {
-            status: 'sponsored',
-            sponsorName: 'NAWGATI',
-            logo: '/images/brands/nawgati_dark.svg'
-          },
-          coPoweredBy: { status: 'available', label: 'AVAILABLE' }
-        }
       },
 
       {
@@ -681,8 +663,8 @@ const ArtistList = () => {
                 {artist.status === 'executed' && (
                   <div className="artist-executed-block">
                     <span className="sponsorship-badge badge-executed">
-                      <CheckCircle2 size={14} strokeWidth={2.4} />
-                      <span>SUCCESSFULLY EXECUTED</span>
+                      <CheckCircle2 size={14} strokeWidth={2.4} style={{ flexShrink: 0 }} />
+                      <span>{artist.statusLabel || 'SUCCESSFULLY EXECUTED'}</span>
                     </span>
                   </div>
                 )}
@@ -738,8 +720,20 @@ const ArtistList = () => {
                 )}
 
                 <div className="card-shows">
-                  <h4 className="shows-title"><Calendar size={18} /> {artist.status === 'executed' ? 'Event Dates' : 'Upcoming Shows'}</h4>
+                  <h4 className="shows-title"><Calendar size={18} /> {artist.upcomingNotice ? 'Upcoming Shows' : (artist.status === 'executed' ? 'Event Dates' : 'Upcoming Shows')}</h4>
                   <div className="shows-table-container inline-shows">
+                    {artist.upcomingNotice && (
+                      <div className="month-group tba-group">
+                        <h5>{artist.upcomingNotice.label}</h5>
+                        <table className="shows-table">
+                          <tbody>
+                            <tr className="tba-row">
+                              <td colSpan="2">{artist.upcomingNotice.value}</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    )}
                     {Object.entries(grouped).map(([monthYear, showsList]) => (
                       <div key={monthYear} className="month-group">
                         <h5>{monthYear}</h5>
