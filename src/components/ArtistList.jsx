@@ -73,7 +73,7 @@ const ArtistList = () => {
         description: "High-energy standup comedian with great crowd work.",
         shows: [
        
-           "Dec 26, 2026 - Bengaluru",
+          "Dec 26, 2026 - Bengaluru",
           "Dec 27, 2026 - Kedarnath Sahni Auditorium: Delhi",
           "Jan 02, 2027 - Ahmedabad",
           "Jan 03, 2027 - Mumbai",
@@ -166,7 +166,11 @@ const ArtistList = () => {
           "Feb 27, 2027 - Bangalore",
           "Mar 7, 2027 - Delhi"
         ],
-        instagram: "https://www.instagram.com/realkhansaab/"
+        instagram: "https://www.instagram.com/realkhansaab/",
+        sponsorship: {
+          titleSponsor: { status: 'available', label: 'AVAILABLE' },
+          coPoweredBy: { status: 'available', label: 'AVAILABLE' }
+        }
       },
 
       {
@@ -459,7 +463,11 @@ const ArtistList = () => {
           "Feb 14, 2027 - Mumbai",
           "March 7, 2027 - Delhi"
         ],
-        instagram: "https://www.instagram.com/jasleenroyal/"
+        instagram: "https://www.instagram.com/jasleenroyal/",
+        sponsorship: {
+          titleSponsor: { status: 'available', label: 'AVAILABLE' },
+          coPoweredBy: { status: 'available', label: 'AVAILABLE' }
+        }
       },
       {
         id: "",
@@ -479,7 +487,11 @@ const ArtistList = () => {
            "March 20, 2027 - Kolkata",
            "March 21, 2027 - Hyderabad", 
         ],
-        instagram: "https://www.instagram.com/prateekkuhad/"
+        instagram: "https://www.instagram.com/prateekkuhad/",
+        sponsorship: {
+          titleSponsor: { status: 'available', label: 'AVAILABLE' },
+          coPoweredBy: { status: 'available', label: 'AVAILABLE' }
+        }
       },
       {
         id: "",

@@ -157,7 +157,11 @@ const rawArtistsData = [
       "Feb 27, 2027 - Bangalore",
       "Mar 7, 2027 - Delhi"
     ],
-    instagram: "https://www.instagram.com/realkhansaab/"
+    instagram: "https://www.instagram.com/realkhansaab/",
+    sponsorship: {
+      titleSponsor: { status: 'available', label: 'AVAILABLE' },
+      coPoweredBy: { status: 'available', label: 'AVAILABLE' }
+    }
   },
   {
     id: "Lakhwinder Wadali Deck (1)_compressed.pdf",
@@ -450,7 +454,11 @@ const rawArtistsData = [
       "Feb 14, 2027 - Mumbai",
       "March 7, 2027 - Delhi"
     ],
-    instagram: "https://www.instagram.com/jasleenroyal/"
+    instagram: "https://www.instagram.com/jasleenroyal/",
+    sponsorship: {
+      titleSponsor: { status: 'available', label: 'AVAILABLE' },
+      coPoweredBy: { status: 'available', label: 'AVAILABLE' }
+    }
   },
   {
     id: "",
@@ -470,7 +478,11 @@ const rawArtistsData = [
       "March 20, 2027 - Kolkata",
       "March 21, 2027 - Hyderabad",   
     ],
-    instagram: "https://www.instagram.com/prateekkuhad/"
+    instagram: "https://www.instagram.com/prateekkuhad/",
+    sponsorship: {
+      titleSponsor: { status: 'available', label: 'AVAILABLE' },
+      coPoweredBy: { status: 'available', label: 'AVAILABLE' }
+    }
   },
   {
     id: "",
