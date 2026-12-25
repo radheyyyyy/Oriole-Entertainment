@@ -41,6 +41,7 @@ const rawArtistsData = [
     image: "hifaf.jpg",
     description: "Himalayan Indie Film and Arts Festival.",
     shows: [
+      "SUCCESSFULLY CONCLUDED",
       "Dec 11, 2026 - Devlok, Baragrahan, Manali",
       "Dec 12, 2026 - Devlok, Baragrahan, Manali",
       "Dec 13, 2026 - Devlok, Baragrahan, Manali"
@@ -64,11 +65,20 @@ const rawArtistsData = [
     image: "harsh-gujral.jpg",
     description: "High-energy standup comedian with great crowd work.",
     shows: [
-        
-          
-          "Dec 25, 2026 - Pune",
+         
           "Dec 26, 2026 - Bengaluru",
-          "Dec 27, 2026 - Kedarnath Sahni Auditorium: Delhi"
+          "Dec 27, 2026 - Kedarnath Sahni Auditorium: Delhi",
+          "Jan 02, 2027 - Ahmedabad",
+          "Jan 03, 2027 - Mumbai",
+          "Jan 28, 2027 - Amritsar",
+          "Jan 29, 2027 - Bathinda",
+          "Jan 30, 2027 - Jalandhar",
+          "Jan 31, 2027 - Ludhiana",
+          "Feb 05, 2027 - Mumbai",
+          "Feb 12, 2027 - Surat",
+          "Feb 13, 2027 - Vadodara",
+          "Feb 14, 2027 - Ahmedabad",
+          "Feb 20, 2027 - Chandigarh",
     ],
     instagram: "https://www.instagram.com/realharshgujral/"
   },
@@ -103,7 +113,11 @@ const rawArtistsData = [
       "Jan 22, 2027 - Kolkata",
       "Jan 23, 2027 - Bengaluru",
       "Jan 24, 2027 - Chennai / Guwahati",
-      "Feb 7, 2027 - Delhi"
+      "Feb 7, 2027 - Delhi",
+      "Feb 21, 2027- Pune",
+      "March 13, 2027 - Raipur",
+      "March 14, 2027 - Nagpur",
+      "Apr 3, 2027 - Ahmedabad",  
     ],
     instagram: "https://www.instagram.com/just.avinashgupta/"
   },
@@ -135,13 +149,13 @@ const rawArtistsData = [
     description: "Soulful Punjabi and Sufi singer known for his emotionally charged sound and generational hits.",
     shows: [
       "Jan 31, 2027 - Gurugram (Venue TBA)",
-      "Feb 6, 2027 - Shanmukhanda, Mumbai",
-      "Feb 7, 2027 - Kopa Mall, Pune",
-      "Feb 14, 2027 - CP67, Chandigarh",
-      "Feb 20, 2027 - Regalia, Lucknow",
-      "Feb 21, 2027 - Mall of Dehradun, Dehradun",
-      "Mar 6, 2027 - Phoenix Mall, Bangalore",
-      "Mar 7, 2027 - KD Jadhav, Delhi"
+      "Feb 6, 2027 - Pune",
+      "Feb 7, 2027 - Mumbai",
+      "Feb 13, 2027 - Dehradun",
+      "Feb 14, 2027 - Chandigarh",
+      "Feb 20, 2027 -  Lucknow",
+      "Feb 27, 2027 - Bangalore",
+      "Mar 7, 2027 - Delhi"
     ],
     instagram: "https://www.instagram.com/realkhansaab/"
   },
@@ -151,7 +165,7 @@ const rawArtistsData = [
     image: "lakhwinder-wadali.jpg",
     description: "Renowned classical and Sufi artist.",
     shows: [
-      "Dec 25, 2026 - Bangalore",
+      
       "Jan 9, 2027 - Chandigarh",
       "Jan 16, 2027 - Pune",
       "Jan 20, 2027 - Ludhiana",
@@ -163,11 +177,21 @@ const rawArtistsData = [
   },
   {
     id: "Rabbi Shergill  (1)_compressed.pdf",
-    name: "Rabbi Shergill",
+    name: "Rabbi Shergill", 
     image: "rabbi-shergill.jpg",
     description: "Sufi rock pioneer with thought-provoking lyrics.",
     shows: [
-      "To Be Announced"
+      "Jan 30, 2027 - Bengaluru",
+      "Jan 31, 2027 - Hyderabad",
+      "Feb 6, 2027 - Chandigarh",
+      "Feb 7, 2027 - Jammu",
+      "Feb 14, 2027 - Ahmedabad",
+      "Feb 20, 2027 - Pune",
+      "Feb 21, 2027 - Mumbai",
+      "Feb 26, 2027 - Dehradun",
+      "Feb 27, 2027 - Delhi/Gurgaon",
+      "Feb 28, 2027 - Jaipur",
+
     ],
     instagram: "https://www.instagram.com/rabbishergill/",
     sponsorship: {
@@ -185,9 +209,7 @@ const rawArtistsData = [
     image: "ravi-gupta.jpg",
     description: "Observational comedy that hits right at home.",
     shows: [
-         
-         
-          "Dec 25, 2026 - The Fine Arts Society, Mumbai",
+        
           "Dec 26, 2026 - Sophia Bhabha Auditorium, Mumbai",
           "Dec 27, 2026 - Sir Mutha Venkatasubba Rao Concert Hall: Chennai",
           "Dec 28, 2026 - Akola",
@@ -247,13 +269,11 @@ const rawArtistsData = [
     shows: [
       
       
+       "Jan 8, 2027 - Delhi",
+      "Jan 24, 2027 - Jaipur",
+      "Jan 16, 2027 - Kolkata",
       
-      "Dec 27, 2026 - Jaipur",
-      "Jan 8, 2027 - Dehradun",
-      "Jan 9, 2027 - Delhi",
-      "Jan 15, 2027 - Kolkata",
-      "Jan 16, 2027 - Guwahati",
-      "Jan 17, 2027 - Siliguri"
+      
     ],
     instagram: "https://www.instagram.com/__chikka/"
   },
@@ -278,7 +298,7 @@ const rawArtistsData = [
     image: "karma.jpg",
     description: "Dynamic rapper and hip-hop artist with hard-hitting lyrics.",
     shows: [
-      "To be announced - New Delhi"
+      "Feb 6, 2027 - New Delhi"
     ],
     instagram: "https://www.instagram.com/karmathelekhak/?hl=en"
   },
@@ -307,7 +327,7 @@ const rawArtistsData = [
     name: "Hargun Kaur",
     image: "hargun-kaur.jpg",
     description: "Versatile singer and performer known for her captivating voice.",
-    shows: ["Oct 4, 2026 - CP 67 Mohali"],
+    shows: ["TBA"],
     instagram: "https://www.instagram.com/iamhargunkaur/?hl=en"
   },
   {
@@ -316,9 +336,6 @@ const rawArtistsData = [
     image: "vikas-kush-sharma.png",
     description: "Standup comedian known for his hilarious and engaging performances.",
     shows: [
-     
-      "Dec 25, 2026 - Guftagu, Gurugram",
-      "Dec 26, 2026 - To Be Announced",
       "Dec 27, 2026 - IRDT, Dehradun",
       "Dec 31, 2026 - Guftagu, Gurugram",
       "Jan 1, 2027 - Guftagu, Gurugram",
@@ -430,7 +447,8 @@ const rawArtistsData = [
     image: "jasleen-royal.jpg",
     description: "Jasleen Kaur Royal is an Indian singer, songwriter and composer who sings in Punjabi, Hindi, Bengali and Gujarati. In 2022, she won the Filmfare Award for Best Music Director for the film Shershaah (2021).",
     shows: [
-      "To Be Announced"
+      "Feb 14, 2027 - Mumbai",
+      "March 7, 2027 - Delhi"
     ],
     instagram: "https://www.instagram.com/jasleenroyal/"
   },
@@ -440,7 +458,17 @@ const rawArtistsData = [
     image: "prateek-kuhad.jpg",
     description: "Prateek Kuhad is an Indian singer-songwriter and musician who makes independent music in Hindi and English. He is best known for his tracks \"Kasoor\" and \"Co2\".",
     shows: [
-      "To Be Announced"
+      "Jan 30, 2027 - Delhi",
+      "Feb 12, 2027 - Chennai",
+      "Feb 27, 2027 - Mumbai",
+      "March 5, 2027 - Ahmedabad",
+      "March 6, 2027 - Ahmedabad",
+      "March 7, 2027 - Ahmedabad",
+      "March 12, 2027 - Bengaluru",
+      "March 13, 2027 - Bengaluru",
+      "March 14, 2027 - Bengaluru",
+      "March 20, 2027 - Kolkata",
+      "March 21, 2027 - Hyderabad",   
     ],
     instagram: "https://www.instagram.com/prateekkuhad/"
   },
@@ -453,6 +481,20 @@ const rawArtistsData = [
       "To Be Announced"
     ],
     instagram: "https://www.instagram.com/rj_pranit/"
+  },
+  {
+    id: "Anuv Jain Sponsorship Deck.pdf",
+    name: "Anuv Jain",
+    image: "anuv-jain.jpg",
+    description: "Headlining Astitva 2027 — the voice of India's Gen Z with 18M+ Spotify monthly listeners, 1.8B YouTube views, and 4M Instagram followers.",
+    shows: [
+      "Feb 20, 2027 - KD Jadhav Stadium, Delhi"
+    ],
+    instagram: "https://www.instagram.com/anuvjain/",
+    sponsorship: {
+      titleSponsor: { status: 'available', label: 'AVAILABLE' },
+      coPoweredBy: { status: 'available', label: 'AVAILABLE' }
+    }
   }
 ];
 
