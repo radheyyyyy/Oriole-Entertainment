@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { Calendar, FileText, Lock } from 'lucide-react';
+import { Calendar, FileText, Lock, CheckCircle2 } from 'lucide-react';
 import './UpcomingTours.css';
 
 const rawArtistsData = [
@@ -40,8 +40,8 @@ const rawArtistsData = [
     name: "HIFAF",
     image: "hifaf.jpg",
     description: "Himalayan Indie Film and Arts Festival.",
+    status: "executed",
     shows: [
-      "SUCCESSFULLY CONCLUDED",
       "Dec 11, 2026 - Devlok, Baragrahan, Manali",
       "Dec 12, 2026 - Devlok, Baragrahan, Manali",
       "Dec 13, 2026 - Devlok, Baragrahan, Manali"
@@ -678,6 +678,16 @@ export default function UpcomingTours() {
                   </div>
                 </div>
 
+                {/* Execution Status Badge */}
+                {artist.status === 'executed' && (
+                  <div className="tour-card__executed">
+                    <span className="sponsor-badge badge-executed">
+                      <CheckCircle2 size={14} strokeWidth={2.4} />
+                      SUCCESSFULLY EXECUTED
+                    </span>
+                  </div>
+                )}
+
                 {/* Sponsorship ONLY if defined for this artist */}
                 {artist.sponsorship && (
                   <div className="tour-card__sponsorship">
@@ -722,7 +732,7 @@ export default function UpcomingTours() {
 
                 {/* Upcoming Shows */}
                 <div className="tour-card__shows">
-                  <h4><Calendar size={16} /> Upcoming Shows</h4>
+                  <h4><Calendar size={16} /> {artist.status === 'executed' ? 'Event Dates' : 'Upcoming Shows'}</h4>
                   <div className="shows-list">
                     {Object.entries(grouped).map(([monthYear, showsList]) => (
                       <div key={monthYear} className="shows-month">

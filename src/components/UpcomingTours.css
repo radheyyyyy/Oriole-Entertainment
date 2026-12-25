@@ -116,6 +116,25 @@
   margin-top: 0.4rem;
 }
 
+.tour-card__executed {
+  padding: 0.78rem 1.4rem;
+  background: rgba(22, 163, 74, 0.06);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badge-executed {
+  background: rgba(22, 163, 74, 0.12);
+  color: #15803d;
+  border: 1px solid rgba(22, 163, 74, 0.3);
+  padding: 0.32rem 0.9rem;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+}
+
 /* Sponsorship Block */
 .tour-card__sponsorship {
   padding: 0.85rem 1.4rem;

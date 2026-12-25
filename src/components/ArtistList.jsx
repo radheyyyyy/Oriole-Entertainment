@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X, Calendar, ExternalLink, FileText, Link2, Lock } from 'lucide-react';
+import { X, Calendar, ExternalLink, FileText, Link2, Lock, CheckCircle2 } from 'lucide-react';
 
 const ArtistList = () => {
   const [artists, setArtists] = useState([]);
@@ -45,8 +45,8 @@ const ArtistList = () => {
         name: "HIFAF",
         image: "hifaf.jpg",
         description: "Himalayan Indie Film and Arts Festival.",
+        status: "executed",
         shows: [
-          "SUCCESSFULLY CONCLUDED",
           "Dec 11, 2026 - Devlok, Baragrahan, Manali",
           "Dec 12, 2026 - Devlok, Baragrahan, Manali",
           "Dec 13, 2026 - Devlok, Baragrahan, Manali"
@@ -118,11 +118,16 @@ const ArtistList = () => {
          "Jan 22, 2027 - Kolkata",
          "Jan 23, 2027 - Bengaluru",
          "Jan 24, 2027 - Chennai / Guwahati",
+         "Feb 6, 2027 - Indore",
          "Feb 7, 2027 - Delhi",
+         "Feb 20, 2027 - Mumbai",
          "Feb 21, 2027- Pune",
+         "March 12, 2027 - Jabalpur",
          "March 13, 2027 - Raipur",
          "March 14, 2027 - Nagpur",
-         "Apr 3, 2027 - Ahmedabad", 
+         "Apr 2, 2027 - Surat",
+         "Apr 3, 2027 - Ahmedabad",
+         "Apr 4, 2027 - Vadodara", 
           
         ],
         instagram: "https://www.instagram.com/just.avinashgupta/"
@@ -673,6 +678,15 @@ const ArtistList = () => {
                   </div>
                 </div>
 
+                {artist.status === 'executed' && (
+                  <div className="artist-executed-block">
+                    <span className="sponsorship-badge badge-executed">
+                      <CheckCircle2 size={14} strokeWidth={2.4} />
+                      <span>SUCCESSFULLY EXECUTED</span>
+                    </span>
+                  </div>
+                )}
+
                 {artist.sponsorship && (
                   <div className="artist-sponsorship-block">
                     {artist.sponsorship.titleSponsor && (
@@ -724,7 +738,7 @@ const ArtistList = () => {
                 )}
 
                 <div className="card-shows">
-                  <h4 className="shows-title"><Calendar size={18} /> Upcoming Shows</h4>
+                  <h4 className="shows-title"><Calendar size={18} /> {artist.status === 'executed' ? 'Event Dates' : 'Upcoming Shows'}</h4>
                   <div className="shows-table-container inline-shows">
                     {Object.entries(grouped).map(([monthYear, showsList]) => (
                       <div key={monthYear} className="month-group">
