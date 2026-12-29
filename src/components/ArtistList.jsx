@@ -74,15 +74,18 @@ const ArtistList = () => {
         description: "High-energy standup comedian with great crowd work.",
         shows: [
        
-          "Dec 26, 2026 - Bengaluru",
-          "Dec 27, 2026 - Kedarnath Sahni Auditorium: Delhi",
-          "Jan 02, 2027 - Ahmedabad",
-          "Jan 03, 2027 - Mumbai",
+          
+          "Jan 02, 2027 - Panipat",
+          "Jan 03, 2027 - Mohali",
+          "Jan 28, 2027 - Amritsar",
+          "Jan 24, 2027 - Hyderabad",
           "Jan 28, 2027 - Amritsar",
           "Jan 29, 2027 - Bathinda",
           "Jan 30, 2027 - Jalandhar",
           "Jan 31, 2027 - Ludhiana",
           "Feb 05, 2027 - Mumbai",
+          "Feb 06, 2027 - Nagpur",
+          "Feb 07, 2027 - Amravati",
           "Feb 12, 2027 - Surat",
           "Feb 13, 2027 - Vadodara",
           "Feb 14, 2027 - Ahmedabad",
